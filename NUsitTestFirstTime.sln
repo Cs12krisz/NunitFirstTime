@@ -1,0 +1,31 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.14.36616.10 d17.14
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "NUsitTestFirstTime", "NUsitTestFirstTime\NUsitTestFirstTime.csproj", "{57A35B9E-6625-41E5-8237-7A8137DE2971}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "NUsitTestFirstTimeTests", "NUsitTestFirstTimeTests\NUsitTestFirstTimeTests.csproj", "{9E802132-796B-4B12-B819-BA13D553C8C2}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{57A35B9E-6625-41E5-8237-7A8137DE2971}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{57A35B9E-6625-41E5-8237-7A8137DE2971}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{57A35B9E-6625-41E5-8237-7A8137DE2971}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{57A35B9E-6625-41E5-8237-7A8137DE2971}.Release|Any CPU.Build.0 = Release|Any CPU
+		{9E802132-796B-4B12-B819-BA13D553C8C2}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{9E802132-796B-4B12-B819-BA13D553C8C2}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{9E802132-796B-4B12-B819-BA13D553C8C2}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{9E802132-796B-4B12-B819-BA13D553C8C2}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {A1733AC8-F252-4D63-8540-3B8994337045}
+	EndGlobalSection
+EndGlobal
